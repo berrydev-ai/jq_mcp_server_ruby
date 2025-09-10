@@ -1,0 +1,3 @@
+#!/usr/bin/env ruby
+
+require "jq_mcp_server"
